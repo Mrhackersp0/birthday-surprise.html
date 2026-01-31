@@ -1,0 +1,269 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Birthday Shafaq..!!😽 </title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+<style>
+body{
+  margin:0;
+  font-family:Poppins,sans-serif;
+  background: linear-gradient(180deg, #ffe6f0, #fff5fa);
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  min-height:100vh;
+  overflow-y:auto;
+}
+
+.card{
+  background:linear-gradient(180deg,#fff1f7,#ffe3ef);
+  padding:40px;
+  border-radius:26px;
+  box-shadow:0 20px 50px rgba(255,92,138,0.35);
+  text-align:center;
+  max-width:540px;
+  width:90%;
+  animation:fadeIn 0.8s ease;
+  border:2px solid rgba(255,255,255,0.6);
+}
+.card:hover{
+  box-shadow:0 0 25px rgba(255,92,138,0.5),
+             0 0 50px rgba(255,92,138,0.3);
+}
+
+.hidden{display:none;}
+
+h1{color:#ff5c8a;}
+p{color:#555;}
+
+button{
+  padding:12px 22px;
+  border:none;
+  border-radius:14px;
+  background:#ff5c8a;
+  color:white;
+
+  font-size:16px;
+  cursor:pointer;
+  display:block;
+  margin:20px auto;
+  transition:transform 0.2s;
+  box-shadow:0 0 10px rgba(255,92,138,0.6),
+             0 0 20px rgba(255,92,138,0.5),
+             0 0 30px rgba(255,92,138,0.4);
+  animation:glowPulse 2s infinite;
+}
+
+.gifts{
+  display:grid;
+  grid-template-columns:repeat(2,1fr);
+  gap:14px;
+  margin-top:24px;
+}
+
+.gift{
+  background:#ffe6ef;
+  padding:18px;
+  border-radius:14px;
+  cursor:pointer;
+  font-weight:500;
+  transition:0.2s;
+}
+.gift:hover{
+  background:#ffd1e3;
+  transform:scale(1.05);
+}
+
+/* Animations */
+@keyframes fadeIn{
+  from{opacity:0;transform:translateY(20px);}
+  to{opacity:1;transform:translateY(0);}
+}
+
+/* Floating hearts */
+.heart{
+  position:absolute;
+  bottom:-20px;
+  color:#ff5c8a;
+  font-size:20px;
+  animation:floatUp 6s linear infinite;
+}
+
+@keyframes floatUp{
+  from{transform:translateY(0);opacity:1;}
+  to{transform:translateY(-110vh);opacity:0;}
+}
+.glow-btn{
+  box-shadow:0 0 10px rgba(255,92,138,0.6),
+             0 0 20px rgba(255,92,138,0.5),
+             0 0 30px rgba(255,92,138,0.4);
+  animation:glowPulse 2s infinite;
+}
+
+@keyframes glowPulse{
+  0%{
+    box-shadow:0 0 8px rgba(255,92,138,0.5),
+               0 0 16px rgba(255,92,138,0.4);
+  }
+  50%{
+    box-shadow:0 0 18px rgba(255,92,138,0.8),
+               0 0 30px rgba(255,92,138,0.6);
+  }
+  100%{
+    box-shadow:0 0 8px rgba(255,92,138,0.5),
+               0 0 16px rgba(255,92,138,0.4);
+  }
+}
+</style>
+</head>
+
+<body>
+
+<!-- Background Music -->
+<audio autoplay loop>
+  <source src="music.mp3" type="audio/mpeg">
+</audio>
+
+<!-- PAGE 1 -->
+<div class="card" id="page1">
+  <h1>Welcomeee Myyy Loveeee..!!😽✨🫶🏻🫀🌷💐💓💗💖💕💞💘</p><p id="typingText"></p>
+  <but
+This little space was made just for you 💕🎂🎉—to celebrate your birthday 🎈🥳 and the beautiful soul you are 🌸✨💫.
+ Every word here comes from my heart ❤️💖🥰, meant to remind you how deeply loved 💞🤍, cherished 🌹💐, and truly special 🌟👑 you are today ☀️🎊 and always ♾️💍💖✨ </h1>
+  <button onclick="goToPage(2)">Just Continue baby😽💕</button>
+</div>
+
+<!-- PAGE 2 -->
+<div class="card hidden" id="page2">
+  <h1>Happyyy Birthday Shafuuu..!!😽👀✨🫶🏻🫀🌷💐💓💗💖💕💞💘 </h1>
+  <p>Happy Birthday to my forever love 🎂❤️♾️
+You complete my life 💞, light up my days ☀️✨, 
+and fill my heart with love 💖🥹
+Every year with you is a blessing 🎁🙏
+You are my peace 🌸🕊️, my partner 🤝💕, my everything 😘💍✨
+I love you more than words can ever say..!!😽✨🫶🏻🫀🌷💐💓💗💖💕💞💘</p>
+  <button onclick="goToPage(3)">Now Choose Your Gift Baby😽🎁</button>
+</div>
+
+<!-- PAGE 3 -->
+<div class="card hidden" id="page3"> 
+  <h1>Choose anything you want baby..!😽✨🫶🏻🫀🎀
+  this only for my kuchhuuu puchuu meri jaanuuu 
+  meri sweetyyy piee meri pyari wifee..!!😽👀👀👀✨🫶🏻🫀🌷💐💓💗💖💕💞💘🌷💐💓💗💖💕💞💘</h1>
+  <div class="gifts">
+    <div class="gift" onclick="wish('romantic diner')">🍽️ Romantic Dinner</div>
+    <div class="gift" onclick="wish('Long Drive')">🚗 Long Drive</div>
+    <div class="gift" onclick="wish('Surprise Gift')">🎁 Surprise Gift</div>
+    <div class="gift" onclick="wish('Movie Night')">🎬 Movie Night</div>
+    <div class="gift" onclick="wish('just tell me baby anything u want okee baby')"> just tell me baby anything u want okee baby😽💓💗💖💕💞💘🌷💐</div>
+    <div class="gift" onclick="wish('You have a chance to give me a dare, i'll do anything for u baby')"> You have a chance to give me a dare,i'll do anything for u baby..😽💓💗💖💕💞</div>
+    <button onclick="goToPage(4)">Go to my love letter🫶🏻🫀</button>
+</div>
+</div>
+
+<!-- PAGE 4 -->
+<div class="card hidden" id="page4">
+  <h1>From My Heart ❤️</h1>
+
+  <!-- Love Letter -->
+  <div class="love-letter">
+    <p>
+      Dear Baccha..🥹🫶🏻✨🫀<br><br>
+      From the moment you came into my life,
+      everything became warmer and brighter..🥹✨🫶🏻🫀🌷💐💓💗<br><br>
+      You are my smile, my peace, my forever.
+      On your birthday, I promise to love you
+      more with every passing day.<br><br>
+      I promise to love you just like this for the rest of my life.🥹
+🫶🏻🫀🌷💐💓💗💖💕💞💘🌷💐💓💗💖💕💞💘<br><br>
+      Happy Birthday, my love 💖
+    </p>
+  </div>
+
+  <!-- Surprise -->
+  <button onclick="goToPage(5)">Tap For a Surprise😽💕</button>
+</div>
+
+  <div class="surprise hidden" id="surpriseMsg">
+    <p>
+      No matter where life takes us,<br>
+      I choose you. Always ❤️
+    </p>
+  </div>
+</div>
+<script>
+function goToPage(page){
+  document.getElementById('page1').classList.add('hidden');
+  document.getElementById('page2').classList.add('hidden');
+  document.getElementById('page3').classList.add('hidden');
+  document.getElementById('page'+page).classList.remove('hidden');
+
+  if(page===2){
+    confetti();
+  }
+}
+const text = "This little surprise is made just for you,Meri Shafuuu..!!😸🫶🏻✨🫀🌷🌸💐🎀";
+let index = 0;
+const speed = 120;
+
+function typeEffect(){
+  const typingText = document.getElementById("typingText");
+  if(index < text.length){
+    typingText.innerHTML += text.charAt(index);
+    index++;
+    setTimeout(typeEffect, speed);
+  }
+}
+
+window.addEventListener("load", () => {
+  setTimeout(typeEffect, 600);
+});
+
+// Gift message
+function wish(item){
+  alert(`Your wish "${item}" is my command, Shafaq ❤️`);
+}
+
+// Floating hearts
+setInterval(()=>{
+  const heart=document.createElement('div');
+  heart.className='heart';
+  heart.innerHTML='❤️';
+  heart.style.left=Math.random()*100+'vw';
+  heart.style.fontSize=(16+Math.random()*20)+'px';
+  document.body.appendChild(heart);
+  setTimeout(()=>heart.remove(),6000);
+},500);
+
+// Confetti effect
+function confetti(){
+  for(let i=0;i<30;i++){
+    const c=document.createElement('div');
+    c.style.position='absolute';
+    c.style.top='0';
+    c.style.left=Math.random()*100+'vw';
+    c.style.width='8px';
+    c.style.height='8px';
+    c.style.background='#ff5c8a';
+    c.style.opacity='0.8';
+    c.style.animation=`fall ${2+Math.random()*2}s linear`;
+    document.body.appendChild(c);
+    setTimeout(()=>c.remove(),3000);
+  }
+}
+
+const style=document.createElement('style');
+style.innerHTML=`
+@keyframes fall{
+  from{transform:translateY(0);}
+  to{transform:translateY(100vh);}
+}`;
+document.head.appendChild(style);
+</script>
+
+</body>
+</html>
